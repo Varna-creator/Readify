@@ -1,0 +1,75 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="manifest" href="manifest.json">
+   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<body>
+    <div class="logo">
+    Read<span>ify</span>
+    </div>
+   <nav class="navbar">
+        <a href="index.html" class="logo">read<span>ify</span></a>
+        
+        <div class="hamburger" id="hamburger-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <ul class="nav-links" id="nav-menu">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="explorer.html">Explorer</a></li>
+            <li><a href="tracker.html">Tracker</a></li>
+            <li><a href="recommender.html">Randomizer</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="hero-grid">
+            <div class="hero-text">
+                <h1 id="rotating-quote">"A room without books is like a body without a soul."</h1>
+                <p>Join the community of readers tracking their journey.</p>
+                <button class="btn-primary" onclick="window.location.href='explorer.html'">Start Tracking</button>
+            </div>
+            
+            <div class="hero-image">
+                <img src="assets/images/hero-read.svg.jpg" alt="Illustration of a person reading on a tablet">
+            </div>
+        </section>
+
+        <section class="author-section">
+            <h2>✨ Author of the Day</h2>
+            <div class="author-card" id="author-display">
+                <p>Loading today's author...</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="logo" style="color: white;">read<span>ify</span></div>
+            
+            <div class="footer-links">
+                <a href="flow.html">Relax Mode</a>
+                <a href="feedback.html">Feedback</a>
+                <a href="#">Privacy</a>
+            </div>
+
+            <div class="newsletter-form">
+                <p>Get monthly book recommendations:</p>
+                <form id="newsletterForm">
+                    <label for="email" class="sr-only">Email Address</label>
+                    <input type="email" id="email" placeholder="email@example.com" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+            
+            <p>&copy; 2026 Readify Assignment</p>
+        </div>
+    </footer>
+    <script scr = "javascript/main.js" defer> </script>
+</body>
+</html>
